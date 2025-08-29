@@ -8,6 +8,9 @@
     box-sizing:border-box;
     --text-color: black;
 }
+:root {
+    --mobile-menu-margin-mx: 2rem;
+}
 body {
     margin: 0;
 }
@@ -123,10 +126,45 @@ div.hamburger-button {
 ul.hamburger-menu-links {
     display:none;
 }
+
+main.blog-post {
+    display:block;
+    margin: 0 0.75rem;
+}
 @media screen and (max-width:600px) {
+    nav.nav {
+        display:flex;
+        flex-direction:column;
+    }
+    nav .nav-logo {
+        font-size:20pt;
+        text-align:center;
+        z-index:4;
+    }
+    ul.nav-links {
+        translate: 0px -100%;
+        position:absolute;
+        display:flex;
+        flex-direction:column;
+        background-color: white;
+        padding: 100px 0;
+        transition:translate 0.5s ease-in;
+    }
+    ul.nav-links.open {
+        translate:0 10%;
+    }
+    ul.nav-links li {
+        width:100%;
+        max-width: calc(100% - 2*var(--mobile-menu-margin-mx));
+        align-self:center;
+        z-index:2;
+    }
+
+
     div.hamburger-button {
         display:block;
-        align-self:flex-end;
+        align-self:center;
+        z-index:3;
     }
     rect#hamburger-button-middlebar {
         fill:black;
@@ -155,9 +193,7 @@ ul.hamburger-menu-links {
     ul.hamburger-menu-links {
         display:block;
     }
-    ul.nav-links {
-        display:none;
-    }
+    
 }
 
 
