@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasmine's Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> -->
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-logo">
+            <a href="/">
+                Jasmine's Hungarian Restaurant
+            </a>
+        </div>
+        <div class="hamburger-button">
+            <svg id="hamburger-button" width="48" height="48" viewBox="0 0 48 48">
+                <rect id="hamburger-button-topbar" x="6" y="12" width="36" height="4" fill="#000" />
+                <rect id="hamburger-button-middlebar" x="6" y="22" width="36" height="4" fill="#000" />
+                <rect id="hamburger-button-bottombar" x="6" y="32" width="36" height="4" fill="#000" />
+            </svg>
+
+        </div>
+        <ul class="hamburger-menu-links closed">
+            <li class="red"><a href="/">Ordering</a></li>
+            <li class="white"><a href="/menu.html">Menu</a></li>
+            <li class="green"><a href="/reservations.html">Reservations</a></li>
+            <li class="white"><a href="/">Contact</a></li>
+            <li class="red"><a href="/">Catering</a></li>
+            <li class="white"><a href="/"></a></li>
+            <li class="green"></li>
+            <li class="filler"></li>
+        </ul>
+        <ul class="nav-links" id="nav-links">
+            <li class="red"><a href="/">Ordering</a></li>
+            <li class="white"><a href="/menu.html">Menu</a></li>
+            <li class="green"><a href="/reservations.html">Reservations</a></li>
+            <li class="white"><a href="/">Contact</a></li>
+            <li class="red"><a href="/">Catering</a></li>
+            <li class="white"><a href="/"></a></li>
+            <li class="green"></li>
+            <li class="filler"></li>
+        </ul>
+    </nav>
+   
+    <main>
+        <h1 class="text-3xl">Order Now</h1>
+        <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni deleniti aperiam, dolore ducimus non voluptatibus tenetur mollitia exercitationem voluptatum odit, similique, id illum? Iure, atque, corrupti quo similique vero minima eum consequuntur incidunt in perferendis dignissimos nulla error a perspiciatis recusandae alias. Vitae dignissimos facere quas sapiente sint voluptatibus quibusdam quia nobis iure voluptatem expedita aperiam, reprehenderit explicabo cumque error, et nihil necessitatibus similique beatae, officiis nemo a! Dolorem neque accusamus deleniti officia hic et, quod fugiat quis, dolores debitis itaque, libero modi? Officiis sunt, sed quia harum consectetur vel itaque alias, voluptatibus fuga iusto ea culpa perspiciatis? Dolor, nobis.
+        </p>
+        <section>
+            <h2>Foods</h2>
+            <div class="food-cards">
+
+                <div class="food-card">
+                    <div class="food-hero"><img src="images/stuffed-cabbage-rolls.jpg" alt="Stuffed Cabbage Rolls"></div>
+                    <p class="description">
+                        <span class="stinger">Stuffed Cabbage Rolls</span>
+                        Tender cabbage leaves stuffed with a savory blend of ground pork, 
+                        beef, rice, and spices, slowly simmered in a rich tomato sauce. 
+                        A hearty, comforting classic from Eastern Europe.
+                    </p>
+                </div>
+                <div class="food-card">
+                    <div class="food-hero"><img src="images/cauliflower_soup.PNG" alt="Cauliflower Soup"></div>
+                    <p class="description">
+                        <span class="stinger">Cauliflower Soup</span>
+                        A light yet flavorful soup featuring tender cauliflower florets simmered with sweet Hungarian paprika, onions, and savory herbs. 
+                        A traditional and comforting dish with a delicate balance of warmth and spice.
+                    </p>
+                </div>
+                <div class="food-card">
+                    <div class="food-hero"><img src="/images/cheese_pasta.jpg" alt="Cottage Cheese Pasta"></div>
+                    <p class="description">
+                        <span class="stinger">Hungarian Cottage Cheese Pasta</span>
+                        Traditional egg noodles tossed with creamy cottage cheese and crispy smoked bacon, 
+                        finished with a touch of butter and a hint of black pepper. A simple, hearty Hungarian comfort dish.
+                    </p>
+                </div>
+                <div class="food-card">
+                    <div class="food-hero"><img src="/images/lecso.jpg" alt="Hungarian Pepper Stew (Lecs&oacute;)"></div>
+                    <p class="description">
+                        <span class="stinger">Hungarian Pepper Stew (Lecs&oacute;)</span>
+                        A rustic vegetable stew made with sweet peppers, tomatoes, onions, and Hungarian paprika, 
+                        simmered to perfection in a rich, savory sauce. Served as a hearty main or a flavorful side, 
+                        this classic dish captures the essence of Hungarian home cooking.
+                    </p>
+                </div>
+                <div class="food-card">
+                    <div class="food-hero"><img src="/images/porkolt.jpg" alt="Hungarian Beef and Onion Stew (P&ouml;rk&ouml;lt)"></div>
+                    <p class="description">
+                        <span class="stinger">Hungarian Beef and Onion Stew (P&ouml;rk&ouml;lt)</span>
+                        A rich and slow-cooked Hungarian stew made with tender chunks of meat simmered in a savory onion and paprika sauce. 
+                        Deeply flavorful and aromatic, this traditional dish is served with your choice of nokedli (dumplings), potatoes, or crusty bread.
+                    </p>
+                </div>
+                <div class="food-card">
+                    <div class="food-hero"><img src="/images/goose-liver.jpg" alt="Roasted Liver With Caramelized Apples"></div>
+                    <p class="description">
+                        <span class="stinger">Roasted Liver With Caramelized Apples</span>
+                        Succulent goose slow-roasted to golden perfection, paired with sweet, caramelized apples that enhance its rich, savory flavor. A festive and indulgent dish rooted in traditional Hungarian cuisine.
+                    </p>
+                </div>
+                <div class="food-card">
+                    <div class="food-hero"><img src="/images/chimney-cake.jpg" alt="Chimney Cake (K&uuml;rt&odblac;skal&aacute;cs)"></div>
+                    <p class="description"><span class="stinger">Chimney Cake (K&uuml;rt&odblac;skal&aacute;cs)</span></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <a href="/jobs.html">Careers</a>
+         <aside class="" style="padding:100px;">
+            &odblac;
+            &Odblac;
+            &udblac;
+            &Udblac;
+        </aside>
+
+    </footer>
+</body>
+<script src="mobile-scripts.js"></script>
+</html> 

@@ -1,0 +1,314 @@
+@font-face {
+    font-family: "KisMiklos";
+    src: url('fonts/Kismiklos-dj2E.otf');
+}
+
+* {
+    font-family:'KisMiklos',Verdana, sans-serif;
+    box-sizing:border-box;
+    --text-color: black;
+}
+body {
+    margin: 0;
+}
+.hidden {
+    display:none;
+}
+/*
+default font sizes;
+h1 {
+    font-size:2em;
+}
+h2 {
+    font-size:1.5em;
+}
+h3 {
+    font-size: 1.17em;
+}
+h4 {
+    font-size: 1em;
+}
+h5 { 
+    font-size: 0.8em;
+}
+h6 {
+    font-size: 0.7em;
+}
+*/
+.hidden {
+    display:none;
+}
+li {
+    list-style-type:none;
+}
+nav {
+    margin: 0;
+    display:flex;
+    flex-wrap:wrap;
+}
+.nav-logo {
+    width: 100%;
+    background-color: black;
+    padding:1rem 2rem;;
+    font-size:6rem;
+}
+.nav-logo a,
+.nav-logo a:visited {
+    text-transform:none;
+    text-decoration: none;
+    color: #eee;
+}
+ul.nav-links {
+    padding:0;
+    margin:0;
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    width:100%; /* only on desktop */
+
+}
+ul.nav-links li {
+    text-align:center;
+    width: 8.5rem;
+    flex-shrink:1;
+    padding: 12px 24px;
+    color:#eee;
+    min-width:6.5rem;
+    max-width:12rem;
+
+}
+ul.nav-links li.red {
+    background-color: #ce2939;
+}
+ul.nav-links li.red:hover {
+    background-color: hsl(354, 67%, 38%)
+}
+ul.nav-links li.white {
+    background-color: #fff;
+    color:rgb(44, 44, 44);
+}
+ul.nav-links li.white:hover  {
+    background-color: hsl(0, 0%, 98%);
+}
+ul.nav-links li.green{
+    background-color: #477060;
+}
+ul.nav-links li.green:hover{
+    background-color: hsl(157, 22%, 26%);
+}
+ul.nav-links li a,
+ul.nav-links li a:hover {
+    color: inherit;
+    text-decoration: none;
+}
+ul.nav-links li.filler {
+    background: repeating-linear-gradient(
+        90deg, 
+        #fff 0,
+        #fff  8.5rem, 
+        #ce2939 8.5rem,
+        #ce2939 19rem,
+        #fff 19rem,
+        #fff 27.5rem,
+        #477060 27.5rem,
+        #477060 35rem
+    );
+        max-width:initial;
+        flex-grow:1;
+}
+div.hamburger-button {
+    display:none;
+}
+
+ul.hamburger-menu-links {
+    display:none;
+}
+@media screen and (max-width:600px) {
+    div.hamburger-button {
+        display:block;
+        align-self:flex-end;
+    }
+    rect#hamburger-button-middlebar {
+        fill:black;
+        transition: fill 100ms ease-in;
+    }
+    
+
+    rect#hamburger-button-middlebar.closed {
+        fill:transparent;
+    }
+    rect#hamburger-button-topbar,
+    rect#hamburger-button-bottombar {
+        fill:black;
+        transition: transform 175ms ease-in;
+    }
+    rect#hamburger-button-topbar.rotatedown {
+        transform:rotate(-45deg) translate(-25px,25px);
+    }
+    rect#hamburger-button-bottombar.rotateup {
+        transform:rotate(45deg) translate(15px,-32px);
+    }
+
+    ul.hamburger-menu-links.closed {
+        display:none;
+    }
+    ul.hamburger-menu-links {
+        display:block;
+    }
+    ul.nav-links {
+        display:none;
+    }
+}
+
+
+
+
+
+
+
+/* food cards */
+
+
+.food-cards {
+    display:flex;
+    flex-direction:row;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-evenly;
+    column-gap:100px;
+}
+
+
+.food-card {
+    border:1px solid rgb(143, 143, 143);
+    border-radius: 5px;
+    width: 31.25rem;
+}
+.food-card .food-hero {
+    width:100%;
+    height:25rem;
+}
+.food-card .food-hero img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+.food-card .description {
+    color:black;
+    font-size:10.75pt;
+    padding: 0px 1.5rem;
+    text-align:justify;
+}
+.food-card .description .stinger {
+    display:block;
+    font-weight:700;
+    font-size:14pt;
+    padding-bottom:0.75rem;
+}
+.job-board {
+    margin: 0 2rem;
+}
+.job-board h1.job-board-title {
+    font-size:28pt;
+}
+.job-board h1 {
+    font-size:20pt;
+}
+.job-board h2 {
+    font-size:16pt;
+}
+.job-board .job-cards {
+    display:flex;
+    flex-direction:row;
+    flex-wrap:wrap;
+    column-gap: 2rem;
+    /* flex-basis:16rem; */
+}
+
+.job-card {
+    border: 1px solid black;
+    width: 23%;
+    padding: 0 1rem;
+}
+.job-card h1 {
+    display: block;
+}
+.job-card ul {
+    width:100%;
+    display:block;
+}
+.job-card ul li {
+    color:black;
+    width:100%;
+    max-width:initial;
+    padding: 0.5rem 0px;
+    text-align:justify;
+}
+
+
+.job-card ul.responsibilities-chart li span {
+    font-size:13pt;
+    font-weight:700;
+}
+
+
+
+/* reservations */
+.reservation-body {
+    margin: 0 auto;
+    width:80%;
+}
+.reservation-form {
+    display:flex;
+    flex-flow: row wrap;
+}
+
+.form-control {
+    border: 1px solid magenta;
+}
+.form-control.reservation-date-ctrl {
+    border:1px solid blue;
+    flex-grow:1;
+    flex-shrink:1;
+    flex-basis:100%;
+    
+    
+    display:flex;
+    flex-direction:column;
+
+}
+.form-control.reservation-date-ctrl *:nth-child(4){ 
+    align-self:flex-end;
+}
+
+.reservation-date {
+    width:100%;
+
+}
+.reservation-form h4 {
+    flex-basis: 100%;
+}
+
+
+.reservation-time-restriction-details {
+    font-size:8pt;
+    margin-block-start: 0;
+    margin-block-end: 0;
+
+}
+
+ul.reservation-policies {
+    color:black;
+    display:block;
+    width: 500ch;
+}
+ul.reservation-policies li {
+    color:black;
+    list-style-type:circle;
+    width:100%;
+}
+@media (max-width: 1085px) {
+    ul.nav-links li.filler {
+        display:none;
+    }
+}

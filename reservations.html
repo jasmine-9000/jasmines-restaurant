@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservations</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <a href="/">
+                Jasmine's Hungarian Restaurant
+            </a>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li class="red"><a href="/">Ordering</a></li>
+            <li class="white"><a href="/menu.html">Menu</a></li>
+            <li class="green"><a href="/reservations.html">Reservations</a></li>
+            <li class="white"><a href="/">Contact</a></li>
+            <li class="red"><a href="/">Catering</a></li>
+            <li class="white"><a href="/"></a></li>
+            <li class="green"></li>
+            <li class="filler"></li>
+        </ul>
+    </nav>
+    <main class="reservation-body">
+
+        <form class="reservation-form" id="reservation-form">
+            <div class="form-control reservation-date-ctrl">
+
+                <label for="reservation-date">Reservation date</label>
+                <input name="reservation-date" id="reservation-date" type="date">
+                <label for="reservation-time">Time</label>
+                <p class="reservation-time-restriction-details">
+                    We only take reservations between 10:00 AM and 9:00PM
+                </p>
+                <input type="time" name="time">
+            </div>
+            <div class="form-control">
+                
+                <label for="reservation-guest-count">Number of Guests</label>
+                <input type="number" name="reservation-guest-count" id="reservation-guest-count">
+            </div>
+            <div class="form-control">
+                
+                <label for="reservation-contact-phone">Contact Phone</label>
+                <input type="tel" name="reservation-contact-phone" id="reservation-contact-phone">
+            </div>
+            <h4>Preferred Seating</h4>
+            
+            <div class="form-control">
+                
+                <input type="checkbox" name="reservation-ps-main-floor" id="reservation-ps-main-floor">
+                <label for="reservation-ps-main-floor">Indoor - Main Floor</label>
+            </div>
+            <div class="form-control">
+                
+                <input type="checkbox" name="reservation-ps-terrace" id="reservation-ps-terrace">
+                <label for="reservation-ps-terrace">Outdoor - Terrace</label>
+            </div>
+            <div class="form-control"><input type="checkbox" name="reservation-ps-window" id="reservation-ps-window"><label for="reservation-ps-window">Window Seat</label></div>
+            <div class="form-control"><input type="checkbox" name="reservation-ps-nopreference" id="reservation-ps-nopreference"><label for="reservation-ps-nopreference">No Preference</label></div>
+            <div class="form-control">
+                <label for="reservation-special-requests">Special Requests / Dietary restritions</label>
+                <p class="reservation-special-requests-details">(e.g. vegetarian, gluten-free, allergies)</p>
+                <input type="text" name="reservation-special-requests" id="reservation-special-requests">
+            </div>
+            <h4>Event Type </h4>
+            <div class="form-control"><input type="checkbox" name="reservation-et-dinner" id="reservation-et-dinner"><label for="reservation-et-dinner">Dinner</label></div>
+            <div class="form-control"><input type="checkbox" name="reservation-et-lunch" id="reservation-et-lunch"><label for="reservation-et-lunch">Lunch</label></div>
+            <div class="form-control"><input type="checkbox" name="reservation-et-privateparty" id="reservation-et-privateparty"><label for="reservation-et-privateparty">Private Party / Celebration</label></div>
+            <div class="form-control"><input type="checkbox" name="reservation-et-corporate-meeting" id="reservation-et-corporate-meeting"><label for="reservation-et-corporate-meeting">Corporate meeting</label></div>
+            <div class="form-control">
+                <input type="checkbox" name="reservation-et-other" id="reservation-et-other">
+                <label for="reservation-et-other">Other</label>
+                <input type="text" name="reservation-et-other-details" id="reservation-et-other-details" disabled aria-disabled>
+            </div>
+            <input type="hidden" name="reservation-date-of-request" id="reservation-date-of-request" >
+            
+            <h3>Confirmation & Cancellation Policy</h3>
+            <ul class="reservation-policies">
+                <li>
+                    
+                    A $50 deposit is required to hold the reservation, payable at the time of booking.
+                </li>
+                <li>
+                    
+                    Deposits are non-refundable if cancellation occurs within 24 hours of the reserved date/time.
+                </li>
+                <li>
+                    
+                    Cancellations made more than 48 hours in advance will receive a full refund.
+                </li>
+                <li>
+                    Reservations can be modified or canceled by contacting us at <address>reservations@jasminesrestaurant.com</address> (not a functional address yet)
+                    or calling <address>1-800-555-0150</address>.
+                </li>
+                
+            </ul>
+            <h3>Additional Notes</h3>
+            <ul class="reservation-policies">
+                <li>For large parties (10+ guests), please call ahead to discuss menu options and seating arrangements.</li>
+                <li>We recommend arriving 10 minutes early to ensure a smooth seating process.</li>
+            </ul>
+            <input type="submit" value="Make Reservation">
+            
+            
+        </form>
+        <p style="font-style:italic">
+                Thank you for choosing Jasmine's Restaurant! We look forward to serving you!
+        </p>
+    </main>
+
+
+</body>
+<script>
+    let hidden_date = undefined
+    function pad(n) {
+        return String(n).padStart(2, '0')
+    }
+    function fillDateOfRequest(hidden_input) {
+        const n = Date.now()
+        const d = new Date(n)
+        
+        const year = d.getFullYear()
+        const month = pad(d.getMonth() + 1)
+        const day = pad(d.getDate())
+        const hr = pad(d.getHours())
+        const min = pad(d.getMinutes())
+
+        hidden_input.value = `${year}-${month}-${day} ${hr}:${min}`
+    }
+
+    function addToggleOtherTextboxEvent(checkbox, textbox) {
+        checkbox.addEventListener('click', () => {
+             textbox.disabled = !textbox.disabled
+        })
+    }
+    
+    window.onload = () => {
+        hidden_date = document.getElementById('reservation-date-of-request')
+        fillDateOfRequest(hidden_date);
+        console.log(hidden_date.value)
+
+        const event_type_other_checkbox = document.getElementById('reservation-et-other');
+        const event_type_other_textbox = document.getElementById('reservation-et-other-details');
+
+        addToggleOtherTextboxEvent(event_type_other_checkbox, event_type_other_textbox);
+        
+    }
+</script>
+</html>
