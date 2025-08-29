@@ -145,6 +145,9 @@ main.blog-post {
     font-size:36pt;
     font-family:"Holland", 'Courier New', Courier, monospace
 }
+address {
+    font-style:normal;
+}
 
 @media screen and (max-width:600px) {
     nav.nav {
@@ -211,7 +214,11 @@ main.blog-post {
     
 }
 
-
+@media (max-width: 1085px) {
+    ul.nav-links li.filler {
+        display:none;
+    }
+}
 
 
 
@@ -357,9 +364,4 @@ ul.reservation-policies li {
     color:black;
     list-style-type:circle;
     width:100%;
-}
-@media (max-width: 1085px) {
-    ul.nav-links li.filler {
-        display:none;
-    }
 }
