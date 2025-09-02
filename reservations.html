@@ -157,17 +157,19 @@
              textbox.disabled = !textbox.disabled
         })
     }
-    
-    window.onload = () => {
-        hidden_date = document.getElementById('reservation-date-of-request')
+    hidden_date = document.getElementById('reservation-date-of-request')
+
+    function fills() {
+
         fillDateOfRequest(hidden_date);
         console.log(hidden_date.value)
-
+        
         const event_type_other_checkbox = document.getElementById('reservation-et-other');
         const event_type_other_textbox = document.getElementById('reservation-et-other-details');
-
-        addToggleOtherTextboxEvent(event_type_other_checkbox, event_type_other_textbox);
         
+        addToggleOtherTextboxEvent(event_type_other_checkbox, event_type_other_textbox);
     }
+    fills()
+   
 </script>
 </html>

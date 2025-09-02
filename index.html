@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jasmine's Restaurant</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="icon"type="image/png" href="/images/favicon/favicon.png">
     <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,6 +64,15 @@
         <p class="blog-signature">
             Sincerely,
             <span class="signature">Jasmine Kerr</span>
+        </p>
+        <p>
+            Your screen resolution: <span id="resolution"></span>
+        </p>
+        <p>
+            Your current window pixels: <span id="window-resolution"></span>
+        </p>
+        <p>
+            Your current browser pixels: <span id="browser-resolution"></span>
         </p>
 
         <h3>Location:</h3>
@@ -143,4 +153,11 @@
     </footer>
 </body>
 <script src="mobile-scripts.js"></script>
+<script>
+    setInterval(()=> {
+        document.getElementById("resolution").innerHTML = `${screen.width}x${screen.height}`
+        document.getElementById("window-resolution").innerHTML=`${window.innerWidth}x${window.innerHeight}`
+        document.getElementById("browser-resolution").innerHTML=`${window.outerWidth}x${window.outerHeight}`
+    }, 100)
+</script>
 </html> 

@@ -365,3 +365,7 @@ ul.reservation-policies li {
     list-style-type:circle;
     width:100%;
 }
+.alcoholic-drink-details {
+    font-size:8pt;
+    font-style:italic;
+}
