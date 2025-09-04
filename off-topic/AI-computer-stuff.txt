@@ -1,0 +1,97 @@
+NVIDIA RTX Pro 6000 96GB Blackwell Workstation Edition GDDR7 24064 CUDA Cores PCI Express 5.0 x16 600W Blackwell
+https://www.centralcomputer.com/nvidia-rtx-pro-6000-96gb-blackwell-workstation-edition-gddr7-24064-cuda-cores-pci-express-5-0-x16-600w-blackwell.html
+
+$8,299.99
+
+1x PCIe CEM5 16-pin
+600w total board power
+304 mm x 137 mm x 40 mm
+
+
+AMD Ryzen Threadripper 9980X 3.2 GHz 64-Core sTR5 Processor
+https://www.bhphotovideo.com/c/product/1906629-REG/amd_100_100001593wof_ryzen_threadripper_9980x_3_2.html/?ap=y&ap=y&smp=y&smp=y&store=420&lsft=BI%3A514&gad_source=1&gad_campaignid=21407301339&gbraid=0AAAAAD7yMh09Rt6IU1KKwF8s_PwWoXsPa&gclid=Cj0KCQjwzt_FBhCEARIsAJGFWVm2Tk4V7GoQKuUaqiRCgTOJTcFB0zVrLEW7u4zuh44hN6mcuVW0YYAaAtiwEALw_wcB
+
+$5,199.99
+
+sTR5 Socket
+Four-Channel DDR5 ECC Memory
+64 Cores & 128 Threads
+3.2 GHz Base Clock Speed
+256MB L3 Cache Memory
+88 PCIe 5.0 Usable Lanes
+
+
+
+Gigabyte TRX50 AI TOP sTR5 E-ATX Motherboard
+https://www.bhphotovideo.com/c/product/1847786-REG/gigabyte_trx50_ai_top_str5.html
+
+$899.99
+
+E-ATX Form Factor
+sTR5 Socket
+8 x DDR5 ECC R-DIMM Slots
+4 x M.2 | 4 x SATA III
+4 x PCIe 5.0 x16 with PCIe UD Slot X
+2 x 10GbE LAN | Wi-Fi 7 | Bluetooth 5.3
+AMD TRX50 Chipset
+
+
+Gigabyte AORUS WATERFORCE X II 360 AIO Liquid CPU Cooler
+https://www.bhphotovideo.com/c/product/1907383-REG/gigabyte_gp_aorus_waterforce_x_ii_360_aorus_waterforce_x_ii.html/overview
+
+$269.99
+
+360mm Aluminum Radiator
+Triple 120mm ARGB Fans
+Color LCD Screen on Pump
+15" Nylon Sleeved Rubber Tubing
+
+
+
+Samsung 4TB 990 PRO PCIe 4.0 x4 M.2 Internal SSD (quantity: 2)
+https://www.bhphotovideo.com/c/product/1787633-REG/samsung_mz_v9p4t0b_am_4tb_non_hs_990.html
+
+    $269.99 * 2 = 
+$539.98
+
+4TB Storage Capacity
+M.2 2280 Form Factor
+PCIe 4.0 x4 / NVMe 2.0 Interface
+Sequential Reads up to 7450 MB/s
+Sequential Writes up to 6900 MB/s
+Up to 2400TB TBW (Total Bytes Written)
+Samsung V-NAND Flash Technology
+AES 256-Bit Encryption
+
+G.Skill F5-6400R3848F64GE8-T5N 
+DDR5-6400 CL38-48-48-102 1.35V
+512GB (8x64GB)
+
+https://www.gskill.com/product/400/452/1755678629/F5-6400R3848F64GE8-T5N
+(probably $5776.99)
+
+
+
+
+CORSAIR HX1500i Fully Modular Ultra-Low Noise ATX Power Supply - ATX 3.0 & PCIe 5.0 Compliant - 80 Plus Platinum
+https://www.newegg.com/corsair-atx-1500-w-80-plus-platinum-certified-power-supplies-cp-9020261-na/p/N82E16817139320?item=N82E16817139320&source=region&utm_source=google&utm_medium=paid+shopping&utm_campaign=knc-googleadwords-pc-_-pla-_-power+supplies-_-N82E16817139320&id0=Google&id1=22151295323&id2=176509713249&id3=&id4=&id5=pla-2214883440900&id6=&id7=9061320&id8=&id9=g&id10=c&id11=&id12=Cj0KCQjwzt_FBhCEARIsAJGFWVkpl88P4G6asbi6ofbN4YFcqF560GSgBIqjWAaEopLbq9PKtNuLZ-saApjvEALw_wcB&id13=&id14=Y&id15=&id16=730039575781&id17=&id18=&id19=&id20=&id21=pla&id22=8438988&id23=online&id24=N82E16817139320&id25=US&id26=2214883440900&id27=Y&id28=&id29=&id30=8782089551762543277&id31=en&id32=&id33=&id34=&gclsrc=aw.ds&gad_source=1&gad_campaignid=22151295323&gclid=Cj0KCQjwzt_FBhCEARIsAJGFWVkpl88P4G6asbi6ofbN4YFcqF560GSgBIqjWAaEopLbq9PKtNuLZ-saApjvEALw_wcB
+
+
+$264.99
+
+
+
+
+
+-----
+
+Kingston FURY Renegade Pro 256GB DDR5 RAM Module, 
+6000MT/s ECC Registered CL32 DIMM,
+8x32GB Kit, 
+Single-rank Memory, EXPO
+-
+KF560R32RBEK8-256 (Lifetime Warranty)
+https://www.networkhardwares.com/products/kingston-kf560r32rbek8-256-kingston-256gb-6000mt-s-ddr5-ecc-reg-cl32-dimm-kit-of-8-fury-renegade-pro-expo-kf560r32rbek8-256?variant=47493435031757&gad_source=1&gad_campaignid=22023135326&gclid=Cj0KCQjwzt_FBhCEARIsAJGFWVkSIzUDST8L_Xk3aTn4hsYpRg9Eitqh3VZBiFjBouem5o-WBPwZVF0aAgrREALw_wcB
+
+$1,649.99
+
