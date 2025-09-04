@@ -365,9 +365,7 @@ ul.reservation-policies li {
     list-style-type:circle;
     width:100%;
 }
-span.price {
 
-}
 span.price::before {
     content: '$';
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
