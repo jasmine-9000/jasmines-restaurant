@@ -375,3 +375,15 @@ span.price::before {
     font-size:8pt;
     font-style:italic;
 }
+
+
+
+/* footer styles */
+
+footer.footer {
+    
+    background-color:black;
+    padding-left:1rem;
+    padding-right:1rem;
+    padding-top:0.5rem;
+}

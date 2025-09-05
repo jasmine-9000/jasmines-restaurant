@@ -2,12 +2,27 @@
 async function addNavBarToDOM(el) {
     if(el === undefined || el === null) {
         console.error("Could not find navbar parent element.")
-        return;
+        return Promise.reject(new Error("Could not find parent element"));
     }
     const url = "nav-menu.html";
     const response = await fetch(url);
     const result = await response.text()
-    console.log(result)
+    el.innerHTML = result;
+    return result;
+}
+
+async function addFooterToDOM(el) {
+    if(el === undefined || el == null) {
+        console.error("Could not find footer parent element.")
+        return Promise.reject(new Error("Could not find parent element"))
+    }
+    const url = "footer.html";
+    const response = await fetch(url).catch(error => {
+        console.error('Network error: ', error)
+        return Promise.reject(new Error(`Network error: ${error}`))
+    })
+
+    const result = await response.text();
     el.innerHTML = result;
     return result;
 }
@@ -29,4 +44,9 @@ window.onload = async () => {
             navlinks.classList.toggle('open')
         });
     })
+    .catch(()=>{
+        alert('Rejected promise: could not find navbar.')
+    })
+
+    const loadedFooter = await addFooterToDOM(document.getElementById('footer'))
 }
