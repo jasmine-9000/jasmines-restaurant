@@ -8,21 +8,25 @@ async function addNavBarToDOM(el) {
     const response = await fetch(url);
     const result = await response.text()
     console.log(result)
-    el.innerHTML = result
+    el.innerHTML = result;
+    return result;
 }
 
-window.onload = () => {
-    addNavBarToDOM(document.getElementById('main-menu'));
-    const hamburgerButton = document.querySelector('#hamburger-button');
-    const topbar = document.querySelector('#hamburger-button-topbar')
-    const midbar = document.querySelector('#hamburger-button-middlebar')
-    const bottombar = document.querySelector('#hamburger-button-bottombar')
-    const navlinks= document.querySelector('#nav-links')
-    hamburgerButton.addEventListener('click', (e) => {
-        e.preventDefault()
-        midbar.classList.toggle('closed')
-        topbar.classList.toggle('rotatedown')
-        bottombar.classList.toggle('rotateup')
-        navlinks.classList.toggle('open')
+window.onload = async () => {
+    const loadedNavBar = await addNavBarToDOM(document.getElementById('main-menu'))
+    .then(() => {
+        const hamburgerButton = document.querySelector('#hamburger-button');
+        const topbar = document.querySelector('#hamburger-button-topbar')
+        const midbar = document.querySelector('#hamburger-button-middlebar')
+        const bottombar = document.querySelector('#hamburger-button-bottombar')
+        const navlinks= document.querySelector('#nav-links')
+        
+        hamburgerButton.addEventListener('click', (e) => {
+            e.preventDefault()
+            midbar.classList.toggle('closed')
+            topbar.classList.toggle('rotatedown')
+            bottombar.classList.toggle('rotateup')
+            navlinks.classList.toggle('open')
+        });
     })
 }
