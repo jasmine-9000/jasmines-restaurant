@@ -384,8 +384,23 @@ span.price::before {
     footer.footer {
         
         background-color:black;
+        color:white;
         padding-left:1rem;
         padding-right:1rem;
         padding-top:0.5rem;
     }
+
+    .footer-links {
+        color:red;
+    }
+    .footer-social {
+
+    }
+
+    a,
+    a:visited {
+        text-decoration: none;
+        color:inherit;
+    }
+    
 }
