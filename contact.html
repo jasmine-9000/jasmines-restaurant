@@ -42,6 +42,34 @@
             <li class="filler"></li>
         </ul> -->
     </nav>
+    <main>
+        <h1>Contact Us</h1>
+        <form id="contact-form" action="POST">
+            <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" name="fname" id="fname">
+            </div>
+            <div class="form-group">
+                <label for="lname">Last name</label>
+                <input type="text" name="lname" id="lname">
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="text" name="email" id="email">
+            </div>
+            <fieldset>
+                <legend>Query Type</legend>
+                <div class="form-group"><input type="radio" name="query" id="general"><label for="general">General Enquiry</label></div>
+                <div class="form-group"><input type="radio" name="query" id="support"><label for="support">Support Request</label></div>
+            </fieldset>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea name="message" id="message" required></textarea>
+            </div>
+            <div class="form-group"><input type="checkbox" name="consent" id="consent"><label for="consent">I consent to being contacted by our team.</label></div>
+            <button type="submit">Submit</button>
+        </form>
+    </main>
 </body>
 <script src="mobile-scripts.js"></script>
 </html>

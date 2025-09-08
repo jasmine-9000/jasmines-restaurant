@@ -379,11 +379,13 @@ span.price::before {
 
 
 /* footer styles */
+@layer footer {
 
-footer.footer {
-    
-    background-color:black;
-    padding-left:1rem;
-    padding-right:1rem;
-    padding-top:0.5rem;
+    footer.footer {
+        
+        background-color:black;
+        padding-left:1rem;
+        padding-right:1rem;
+        padding-top:0.5rem;
+    }
 }
