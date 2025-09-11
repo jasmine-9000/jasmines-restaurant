@@ -43,35 +43,42 @@
             <li class="filler"></li>
         </ul> -->
     </nav>
-    <main>
+    <main class="contact">
         <h1>Contact Us</h1>
-        <form id="contact-form" action="POST">
+        <form class="contact-form" id="contact-form" action="POST">
             <div class="form-group">
                 <label for="fname">First Name</label>
-                <input type="text" name="fname" id="fname">
+                <input type="text" name="fname" id="fname" required>
             </div>
             <div class="form-group">
                 <label for="lname">Last name</label>
-                <input type="text" name="lname" id="lname">
+                <input type="text" name="lname" id="lname" required>
             </div>
-            <div class="form-group">
+            <div class="form-group grid-span-all">
                 <label for="email">Email</label>
-                <input type="text" name="email" id="email">
+                <input type="text" name="email" id="email" required>
             </div>
-            <fieldset>
+            <fieldset class="grid-span-all">
                 <legend>Query Type</legend>
-                <div class="form-group"><input type="radio" name="query" id="general"><label for="general">General Enquiry</label></div>
-                <div class="form-group"><input type="radio" name="query" id="support"><label for="support">Support Request</label></div>
+                <div class="form-group">
+                    <input type="radio" id="general" name="query" value="general_enquiry" required data-error="a">
+                    <label for="general">General Enquiry</label>
+                </div>
+                <div class="form-group">
+                    <input type="radio" id="support" name="query" value="support" required data-error="abc">
+                    <label for="support">Support Request</label>
+                </div>
+                <span class="error-message"></span>
             </fieldset>
-            <div class="form-group">
+            <div class="form-group grid-span-all">
                 <label for="message">Message</label>
-                <textarea name="message" id="message" required></textarea>
+                <textarea name="message" id="message" required>Hello, I would like to know if you're able to build Shopify e-commerce sites. We're starting a business and we're going to use Shopify. But it would be great to work with an agency who specializes in working with it.</textarea>
             </div>
-            <div class="form-group">
+            <div class="form-group grid-span-all">
                 <input type="checkbox" name="consent" id="consent">
                 <label for="consent">I consent to being contacted by our team.</label>
             </div>
-            <button type="submit">Submit</button>
+            <button type="submit" class="grid-span-all">Submit</button>
         </form>
     </main>
 </body>

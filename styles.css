@@ -12,6 +12,14 @@
     :root {
         --mobile-menu-margin-mx: 2rem;
         --text-color: black;
+
+        --pale-green: hsl(148, 38%, 91%);
+        --green: hsl(169, 82%, 27%);
+        --red: hsl(0, 66%, 54%);
+        --white: hsl(0, 0%, 100%);
+        --light-teal: hsl(186, 15%, 59%);
+        --dark-teal: hsl(187, 24%, 22%);
+
     }
 }
 @layer reset {
@@ -21,6 +29,7 @@
     }
     body {
         margin: 0;
+        line-height:1.6;
     }
     
     li {
@@ -28,6 +37,11 @@
     }
     address {
         font-style:normal;
+    }
+    h1,
+    h2,
+    p {
+        margin-block:0;
     }
 }
 
@@ -39,6 +53,9 @@
     }
     .hidden {
         display:none;
+    }
+    .grid-span-all {
+        grid-column: 1 / -1;
     }
 }
 
@@ -220,108 +237,116 @@ h6 {
 
 }
 
-main.blog-post {
-    display:block;
-    margin: 0 0.75rem;
-}
-.signature{
-    display:block;
-    font-size:36pt;
-    font-family:"Holland", 'Courier New', Courier, monospace
-}
 
+@layer home-page-styles {
 
+    main.blog-post {
+        display:block;
+        margin: 0 0.75rem;
+    }
+    .signature{
+        display:block;
+        font-size:36pt;
+        font-family:"Holland", 'Courier New', Courier, monospace
+    }
+    
+    
+    
+    
+    
+    
+    
+    /* food cards */
+    
+    
+    .food-cards {
+        display:flex;
+        flex-direction:row;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        justify-content: space-evenly;
+        column-gap:100px;
+    }
+    
+    
+    .food-card {
+        border:1px solid rgb(143, 143, 143);
+        border-radius: 5px;
+        width: 31.25rem;
+    }
+    .food-card .food-hero {
+        width:100%;
+        height:25rem;
+    }
+    .food-card .food-hero img {
+        width:100%;
+        height:100%;
+        object-fit:cover;
+    }
+    .food-card .description {
+        color:black;
+        font-size:10.75pt;
+        padding: 0px 1.5rem;
+        text-align:justify;
+    }
+    .food-card .description .stinger {
+        display:block;
+        font-weight:700;
+        font-size:14pt;
+        padding-bottom:0.75rem;
+    }
+}
+    .job-board {
+        margin: 0 2rem;
+    }
+    .job-board h1.job-board-title {
+        font-size:28pt;
+    }
+    .job-board h1 {
+        font-size:20pt;
+    }
+    .job-board h2 {
+        font-size:16pt;
+    }
+    .job-board .job-cards {
+        display:flex;
+        flex-direction:row;
+        flex-wrap:wrap;
+        column-gap: 2rem;
+        /* flex-basis:16rem; */
+    }
+    
+    .job-card {
+        border: 1px solid black;
+        width: 23%;
+        padding: 0 1rem;
+}
+@layer careers-page-styles {
 
-
-
-
-
-/* food cards */
-
-
-.food-cards {
-    display:flex;
-    flex-direction:row;
-    flex-wrap: wrap;
-    align-items: flex-end;
-    justify-content: space-evenly;
-    column-gap:100px;
+    
+    .job-card h1 {
+        display: block;
+    }
+    .job-card ul {
+        width:100%;
+        display:block;
+    }
+    .job-card ul li {
+        color:black;
+        width:100%;
+        max-width:initial;
+        padding: 0.5rem 0px;
+        text-align:justify;
+    }
+    
+    
+    .job-card ul.responsibilities-chart li span {
+        font-size:13pt;
+        font-weight:700;
+    }
+    
+    
 }
-
-
-.food-card {
-    border:1px solid rgb(143, 143, 143);
-    border-radius: 5px;
-    width: 31.25rem;
-}
-.food-card .food-hero {
-    width:100%;
-    height:25rem;
-}
-.food-card .food-hero img {
-    width:100%;
-    height:100%;
-    object-fit:cover;
-}
-.food-card .description {
-    color:black;
-    font-size:10.75pt;
-    padding: 0px 1.5rem;
-    text-align:justify;
-}
-.food-card .description .stinger {
-    display:block;
-    font-weight:700;
-    font-size:14pt;
-    padding-bottom:0.75rem;
-}
-.job-board {
-    margin: 0 2rem;
-}
-.job-board h1.job-board-title {
-    font-size:28pt;
-}
-.job-board h1 {
-    font-size:20pt;
-}
-.job-board h2 {
-    font-size:16pt;
-}
-.job-board .job-cards {
-    display:flex;
-    flex-direction:row;
-    flex-wrap:wrap;
-    column-gap: 2rem;
-    /* flex-basis:16rem; */
-}
-
-.job-card {
-    border: 1px solid black;
-    width: 23%;
-    padding: 0 1rem;
-}
-.job-card h1 {
-    display: block;
-}
-.job-card ul {
-    width:100%;
-    display:block;
-}
-.job-card ul li {
-    color:black;
-    width:100%;
-    max-width:initial;
-    padding: 0.5rem 0px;
-    text-align:justify;
-}
-
-
-.job-card ul.responsibilities-chart li span {
-    font-size:13pt;
-    font-weight:700;
-}
-
-
 
 /* reservations */
 @layer reservation {
@@ -397,6 +422,96 @@ main.blog-post {
     button,
     textarea {
         font: inherit;
+    }
+    main.contact {
+        padding: 2rem;
+        max-inline-size:700px;
+        margin-inline:auto;
+        margin: 0 auto;
+        background-color: var(--white);
+    }
+    form.contact-form {
+        display:grid;
+        gap:1rem;
+        @media (width > 500px) {
+            
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+    form.contact-form .form-group {
+        display:grid;
+        gap:0.25rem;
+    }
+    fieldset:has([required]) legend,
+    form.contact-form .form-group:has(:not([type="radio"])[required]) label {
+        display:flex;
+        gap:1ch;
+        
+        &::after {
+            content: '*';
+            color: var(--green);
+        }
+    }
+    main.contact .form-group:has([type="radio"], [type="checkbox"])
+    {
+        display:flex;
+        gap:1ch;
+    }
+    main.contact input,
+    main.contact textarea,
+    main.contact .form-group:has([type="radio"])
+    {
+        border: 1px solid var(--dark-teal);
+        border-radius:1px;
+        padding: 0.75em 1.5em;
+    }
+    
+    main.contact input,
+    main.contact textarea {
+
+        outline-color:green;
+    }
+    form.contact-form fieldset {
+        border:0;
+        padding:0;
+
+        display:grid;
+        gap:inherit;
+        grid-template-columns: subgrid;
+        @media (width > 500px) {
+            grid-template-columns: inherit;
+        }
+    }
+
+    form.contact-form fieldset legend {
+        margin-bottom: 0.5em;
+    }
+
+    main.contact input[type="radio"],
+    main.contact input[type="checkbox"] {
+        width:1.75cap;
+    }
+    main.contact .form-group:has(input[type="radio"]:checked) {
+        background-color:var(--pale-green);
+        border-color:var(--green);
+    }
+    
+    
+    main.contact textarea {
+        box-sizing:content-box;
+        min-block-size:3lh;
+        resize:block;
+    }
+    main.contact button {
+        background: var(--green);
+        color:white;
+        border:0;
+        border-radius: 4px;
+        padding: 0.75em 1.5em;
+        &:hover, 
+        &:focus-visible {
+            background: var(--dark-teal);
+        }
     }
 }
 
