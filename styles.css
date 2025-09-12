@@ -513,6 +513,16 @@ h6 {
             background: var(--dark-teal);
         }
     }
+    main.contact input:user-invalid {
+        border-color:#ce2939;
+    }
+    .error-message {
+        font-size:10pt;
+        color:#ce2939;
+    }
+    .error-message:empty {
+        display:none;
+    }
 }
 
 /* footer styles */

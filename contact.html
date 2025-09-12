@@ -49,14 +49,17 @@
             <div class="form-group">
                 <label for="fname">First Name</label>
                 <input type="text" name="fname" id="fname" required>
+                <span class="error-message" aria-live="polite"></span>
             </div>
             <div class="form-group">
                 <label for="lname">Last name</label>
                 <input type="text" name="lname" id="lname" required>
+                <span class="error-message" aria-live="polite"></span>
             </div>
             <div class="form-group grid-span-all">
                 <label for="email">Email</label>
                 <input type="text" name="email" id="email" required>
+                <span class="error-message" aria-live="polite"></span>
             </div>
             <fieldset class="grid-span-all">
                 <legend>Query Type</legend>
@@ -68,15 +71,17 @@
                     <input type="radio" id="support" name="query" value="support" required data-error="abc">
                     <label for="support">Support Request</label>
                 </div>
-                <span class="error-message"></span>
+                <span class="error-message" aria-live="polite"></span>
             </fieldset>
             <div class="form-group grid-span-all">
                 <label for="message">Message</label>
                 <textarea name="message" id="message" required>Hello, I would like to know if you're able to build Shopify e-commerce sites. We're starting a business and we're going to use Shopify. But it would be great to work with an agency who specializes in working with it.</textarea>
+                <span class="error-message" aria-live="polite"></span>
             </div>
             <div class="form-group grid-span-all">
                 <input type="checkbox" name="consent" id="consent">
                 <label for="consent">I consent to being contacted by our team.</label>
+                <span class="error-message" aria-live="polite"></span>
             </div>
             <button type="submit" class="grid-span-all">Submit</button>
         </form>
