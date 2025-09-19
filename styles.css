@@ -562,7 +562,20 @@ h6 {
         text-decoration: none;
         color:inherit;
     }
-    svg#bluesky {
-        fill:#477060;
+    svg {
+        height:30px;
+        width:35px;
+    }
+    i.fa {
+        font-size:50px;
+    }
+    svg#bluesky_footer path {
+        fill:white;
+    }
+    @media screen and (min-width: 1024px) {
+        .footer-social {
+
+            text-align: right;
+        }
     }
 }
